@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://veinmido.github.io/toxicvein/sitemap.xml
